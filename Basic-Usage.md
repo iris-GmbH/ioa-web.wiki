@@ -9,8 +9,10 @@ activation of their IRMA onAir-Solution. After a successful login, the dashboard
 On the Dashboard, users are able to download zip-archives which contain the ridership of
 the fleet in a supported data format. To reach the desired ridership you have the
 following filters available:
-• Select days of operation using a calendar
-• Select vehicles from a list containing all vehicles
+
+* Select days of operation using a calendar
+* Select vehicles from a list containing all vehicles
+
 The dialog box “select day of operation” requires the user to mark each calendar day, which
 will be included as a part of the ridership download.
 In the next step “select vehicles” move the selected vehicles from the left column to the
@@ -36,10 +38,12 @@ find a drop down list in the upper left area.
 ### Profile Information
 The user profile contains information, which was discussed and agreed upon by the user
 before the start of the project:
-• The name of the customer or project
-• User’s email address
-• Default setting for the language
-• Time zone for the project to be the same time zone for vehicles in operation
+
+* The name of the customer or project
+* User’s email address
+* Default setting for the language
+* Time zone for the project to be the same time zone for vehicles in operation
+
 This information is available by clicking the “Account Info” button.
 
 ![Account Information](https://www.irmaonair.com/other/github/web-information.png)
