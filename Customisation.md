@@ -1,5 +1,3 @@
-# Customomisation
-
 > WORK IN PROGRESS
 
 This pages describes how to edit the application to customize it for own benefits.
