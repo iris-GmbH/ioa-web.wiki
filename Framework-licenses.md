@@ -4,6 +4,8 @@ Frontend and backend framework list
 ## Frontend
 | License						| Component																												|
 | -----------------------------	| --------------------------------------------------------------------------------------------------------------------- |
+| MIT							| [jquery](https://github.com/jquery/jquery)															|
+| MIT							| [jquery-ui](https://github.com/jquery/jquery-ui)															|
 | MIT							| [Fullcalendar](https://github.com/fullcalendar/fullcalendar)															|
 | MIT							| [Blobjs + FileSaver](https://github.com/eligrey/FileSaver.js)															|
 | MIT							| [jquery.multi-select.js](https://github.com/lou/multi-select)															|
