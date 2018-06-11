@@ -1,6 +1,8 @@
 # Configuration
 
 IRMA onAir Web - Configuration Parameter Table (Restart the application to apply settings)
+Note: Look into the logfiles when a problem occurs. (Path - [...]/wwwroot/App_Data/Logs/)
+
 ##### Default [appsettings.json](https://github.com/iris-GmbH/ioa-web/blob/master/CodenameYami/appsettings.json)
 
 ## Main Settings
