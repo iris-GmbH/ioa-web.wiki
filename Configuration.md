@@ -4,7 +4,7 @@ IRMA onAir Web - Configuration Parameter Table (Restart the application to apply
 ##### Default [appsettings.json](https://github.com/iris-GmbH/ioa-web/blob/master/CodenameYami/appsettings.json)
 
 ## Main Settings
-| Fieldname			     | Type			| Default value			| Possible Value						| Description/Notes																								|
+| Fieldname			     | Type			| Default value			| Value/s						| Description/Notes																								|
 | ---------------------- | ------------ | --------------------- | ------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
 | "Debug"  				 | boolean	    | "false"				| "true", "false"						| Activates the debug frontend version																			|
 | "Scheme"  			 | string	    | "https"				| "http","https"						| Http is not supported by REST API for security reasons.														|
