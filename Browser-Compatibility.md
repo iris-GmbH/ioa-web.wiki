@@ -2,16 +2,16 @@
 This page shows a compatibility table between different webbrowsers for IRMA onAir Web.
 
 ##### Application Support
-Partially Support means, that the Application can (not as expected) work, but does not have to.
-Basic Data revival should be possible, but many features are missing or broken. The Layout will not be rendered properly.
+Partially support means that the application can (not as expected) work, but does not have to.
+Basic Data retrieval should be possible, but some features are missing or broken. The layout might not be rendered properly.
 Those versions are not officially supported by iris-GmbH. Browser with a "Supported - No" tag doesn't work and are needed to be upgraded.
 
 IRMA onAir Web is also functional on mobile devices and tablets. It is necessary to use an
-up-to-date mobile Browser like Google Chrome or Mozilla Firefox. The build-in Browsers
-(Stock web browser) will most likely not work, due to strongly outdated versions. The build-in
+up-to-date mobile browser like Google Chrome or Mozilla Firefox. The build-in browsers
+(stock web browser) will most likely not work, due to strongly outdated versions. The build-in
 webbrowser version is not defined by the system version. The activation of JavaScript is necessary.
 
-The software is developed in a way, that allows the hosting on multiple Platforms like Windows, Linux, etc.
+The software is developed in a way that allows the hosting on multiple platforms like Windows, Linux, etc.
 
 #### IRMA onAir Web should be compatible with following browsers
 | Browser        				| Constructs as | Zip Filename | Max Zip (Blob) Size | Supported | Notes																				|
@@ -34,4 +34,4 @@ The software is developed in a way, that allows the hosting on multiple Platform
 | Opera < 15     				| data: URI     | No           | n/a           		 | Partially | -		       																		|
 | Safari < 6     				| data: URI     | No           | n/a           		 | Partially | -		       																		|
 | Safari 6.1+    				| Blob          | No           | ?             		 | Partially | -		       																		|
-| Safari 10.1+   				| Blob          | Yes          | n/a           		 | Yes       | Pre Installed on iOS 10, Mac OSX 10.12 (Sierra)										|
+| Safari 10.1+   				| Blob          | Yes          | n/a           		 | Yes       | Pre installed on iOS 10, Mac OSX 10.12 (Sierra)										|

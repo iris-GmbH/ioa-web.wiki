@@ -43,7 +43,8 @@ Account and project information of the user are are available by clicking the
 * The name of the customer or project
 * User’s email address
 * Default setting for the language
-* Time zone for the project to be the same time zone for vehicles in operation
+* The time zone of the profile, which also corresponds 
+to the time zone of the vehicles and counting data
 
 ![Account Information](https://www.irmaonair.com/other/github/web-information.png)
 > Image 3: Account Information

@@ -1,5 +1,5 @@
 IRMA onAir Web - 3rd Party Framework Licenses
-Frontend and backend framework list
+Frontend and backend Framework list
 
 ## Frontend
 | License						| Component																												|
