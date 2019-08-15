@@ -2,7 +2,7 @@
 The application requires a username and password for access. The access information will be communicated to the user on
 activation of their IRMA onAir-Solution. After a successful login, the dashboard will open.
 
-![Login with username and password](https://www.irmaonair.com/other/github/web-login.png)
+![Login with username and password](https://static.irmaonair.com/other/github/web-login.png)
 > Image 1: Login with username and password
 
 ###  Download of passenger counting data
@@ -29,7 +29,7 @@ the zip file as a text file.
 
 The “Logout” button in the upper right corner logs out the current user.
 
-![Main view of dashboard](https://www.irmaonair.com/other/github/web-dashboard.png)
+![Main view of dashboard](https://static.irmaonair.com/other/github/web-dashboard.png)
 > Image 2: Main view of dashboard
 
 ### Language
@@ -46,5 +46,5 @@ Account and project information of the user are are available by clicking the
 * The time zone of the profile, which also corresponds 
 to the time zone of the vehicles and counting data
 
-![Account Information](https://www.irmaonair.com/other/github/web-information.png)
+![Account Information](https://static.irmaonair.com/other/github/web-information.png)
 > Image 3: Account Information
