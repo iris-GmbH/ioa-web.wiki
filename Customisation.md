@@ -10,7 +10,7 @@ The files for this can simply be edited and run without further adjustments.
 * Edit the logo and background image
 * Save and run
 
-![Example theme](https://www.irmaonair.com/other/github/web-theme.png)
+![Example theme](https://static.irmaonair.com/other/github/web-theme.png)
 
 ## Add a language (i18n)
 To add a custom translation for the frontend, a new json file is needed.
