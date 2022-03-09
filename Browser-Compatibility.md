@@ -4,7 +4,7 @@ This page shows a compatibility table between different webbrowsers for IRMA onA
 ##### Application Support
 Partially support means that the application can (not as expected) work, but does not have to.
 Basic Data retrieval should be possible, but some features are missing or broken. The layout might not be rendered properly.
-Those versions are not officially supported by iris-GmbH. Browser with a "Supported - No" tag doesn't work and are needed to be upgraded.
+Those versions are not officially supported by iris-GmbH. Browser with a "Supported - No" tag doesn't work and need a upgrade.
 
 IRMA onAir Web is also functional on mobile devices and tablets. It is necessary to use an
 up-to-date mobile browser like Google Chrome or Mozilla Firefox. The build-in browsers
